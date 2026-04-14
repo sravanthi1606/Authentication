@@ -1,0 +1,16 @@
+# Dependencies
+authweb/node_modules/
+
+# Environment variables
+authApi/.env
+
+# Go binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# OS files
+.DS_Store
+Thumbs.db
